@@ -19,26 +19,21 @@
             <nav id="sidebar" class="" aria-label="Dashboard sections"><a class="block px-2 py-2"
                     href="#stats">Overview</a><a class="block px-2 py-2" href="#activity">Activity</a></nav>
             <section>
-                <div id="stats" class="">
-                    <article id="visits" class="">
+                <div id="stats" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <article id="visits" class="p-4 border border-black rounded-lg">
                         <h2>Visits</h2>
                         <p>240</p>
                     </article>
-                    <article id="bookings" class="">
+                    <article id="bookings" class="p-4 border border-black rounded-lg">
                         <h2>Bookings</h2>
                         <p>18</p>
                     </article>
-                    <article id="rating" class="">
+                    <article id="rating" class="p-4 border border-black rounded-lg">
                         <h2>Rating</h2>
                         <p>4.8</p>
                     </article>
-                </div>
-                <section id="activity">
-                    <h2>Recent activity</h2>
-                    <p>New pottery booking</p>
-                </section>
-                <button id="export" class="mr-4 mt-4 px-3 py-2 border rounded-lg ">Export summary</button><button
-                    id="archive" disabled class="mt-4 px-3 py-2 border rounded-lg ">Archive unavailable</button>
+                    <button id="export" class="mr-4 mt-4 px-3 py-2 border rounded-lg ">Export summary</button><button
+                        id="archive" disabled class="mt-4 px-3 py-2 border rounded-lg ">Archive unavailable</button>
             </section>
         </div>
     </main>
