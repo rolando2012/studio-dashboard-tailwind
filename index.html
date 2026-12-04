@@ -4,12 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Proyecto Tailwind</title>
+    <link rel="icon" type="image/svg+xml" href="./tailwind.svg?v=2">
+    <title>Practice studio</title>
     <link href="./dist/output.css" rel="stylesheet">
 </head>
 
-<body class="bg-slate-100 text-slate-900 dark:bg-slate-950 dark:text-white p-8">
-    <h1 class="text-3xl font-bold">¡Hola desde Tailwind CLI!</h1>
+<body>
+    <main id="dashboard" class="max-w-4xl w-full mx-auto p-6 bg-white text-black rounded-xl">
+        <header id="header" class="">
+            <h1 id="heading" class="text-2xl font-bold">Studio overview</h1><button id="theme-toggle"
+                class="px-3 py-2 border rounded-lg">Theme</button>
+        </header>
+        <div id="layout" class="">
+            <nav id="sidebar" class="" aria-label="Dashboard sections"><a class="block px-2 py-2"
+                    href="#stats">Overview</a><a class="block px-2 py-2" href="#activity">Activity</a></nav>
+            <section>
+                <div id="stats" class="">
+                    <article id="visits" class="">
+                        <h2>Visits</h2>
+                        <p>240</p>
+                    </article>
+                    <article id="bookings" class="">
+                        <h2>Bookings</h2>
+                        <p>18</p>
+                    </article>
+                    <article id="rating" class="">
+                        <h2>Rating</h2>
+                        <p>4.8</p>
+                    </article>
+                </div>
+                <section id="activity">
+                    <h2>Recent activity</h2>
+                    <p>New pottery booking</p>
+                </section>
+                <button id="export" class="mr-4 mt-4 px-3 py-2 border rounded-lg ">Export summary</button><button
+                    id="archive" disabled class="mt-4 px-3 py-2 border rounded-lg ">Archive unavailable</button>
+            </section>
+        </div>
+    </main>
+    <script src="./controls.js"></script>
 </body>
 
 </html>
