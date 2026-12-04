@@ -2,6 +2,11 @@
 
 @theme {
     --color-night: #162438;
+    --color-night-surface: #1e314b;
+    --color-night-hover: #263d5c;
+
+    --color-day-surface: #f1f5f9;
+    --color-day-hover: #e2e8f0;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));

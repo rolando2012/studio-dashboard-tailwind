@@ -20,6 +20,10 @@
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
     --color-night: #162438;
+    --color-night-surface: #1e314b;
+    --color-night-hover: #263d5c;
+    --color-day-surface: #f1f5f9;
+    --color-day-hover: #e2e8f0;
   }
 }
 @layer base {
@@ -180,6 +184,9 @@
   .mr-4 {
     margin-right: calc(var(--spacing) * 4);
   }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
   .block {
     display: block;
   }
@@ -235,6 +242,9 @@
   .border-black {
     border-color: var(--color-black);
   }
+  .bg-day-surface {
+    background-color: var(--color-day-surface);
+  }
   .bg-white {
     background-color: var(--color-white);
   }
@@ -272,6 +282,9 @@
     outline-width: 1px;
   }
   @media (hover: hover) {
+    .hover\:bg-day-hover:hover {
+      background-color: var(--color-day-hover);
+    }
     .hover\:opacity-60:hover {
       opacity: 60%;
     }
@@ -314,8 +327,16 @@
   .dark\:bg-night:where(.dark, .dark *) {
     background-color: var(--color-night);
   }
+  .dark\:bg-night-surface:where(.dark, .dark *) {
+    background-color: var(--color-night-surface);
+  }
   .dark\:text-white:where(.dark, .dark *) {
     color: var(--color-white);
+  }
+  @media (hover: hover) {
+    .dark\:hover\:bg-night-hover:where(.dark, .dark *):hover {
+      background-color: var(--color-night-hover);
+    }
   }
   .dark\:focus\:outline-white:where(.dark, .dark *):focus {
     outline-color: var(--color-white);
