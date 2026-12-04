@@ -11,12 +11,12 @@
 
 <body>
     <main id="dashboard" class="max-w-4xl w-full mx-auto p-6 bg-white text-black rounded-xl">
-        <header id="header" class="">
+        <header id="header" class="flex flex-col sm:flex-row gap-4 justify-between">
             <h1 id="heading" class="text-2xl font-bold">Studio overview</h1><button id="theme-toggle"
                 class="px-3 py-2 border rounded-lg">Theme</button>
         </header>
-        <div id="layout" class="">
-            <nav id="sidebar" class="" aria-label="Dashboard sections"><a class="block px-2 py-2"
+        <div id="layout" class="grid grid-cols-1 lg:grid-cols-[160px_1fr] gap-6">
+            <nav id="sidebar" class="hidden lg:block" aria-label="Dashboard sections"><a class="block px-2 py-2"
                     href="#stats">Overview</a><a class="block px-2 py-2" href="#activity">Activity</a></nav>
             <section>
                 <div id="stats" class="grid grid-cols-1 md:grid-cols-3 gap-4">
