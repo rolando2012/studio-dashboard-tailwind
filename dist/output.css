@@ -19,6 +19,7 @@
     --radius-xl: 0.75rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
+    --color-night: #162438;
   }
 }
 @layer base {
@@ -215,9 +216,6 @@
   .justify-between {
     justify-content: space-between;
   }
-  .justify-center {
-    justify-content: center;
-  }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
@@ -309,6 +307,18 @@
     .lg\:grid-cols-\[160px_1fr\] {
       grid-template-columns: 160px 1fr;
     }
+  }
+  .dark\:border-white:where(.dark, .dark *) {
+    border-color: var(--color-white);
+  }
+  .dark\:bg-night:where(.dark, .dark *) {
+    background-color: var(--color-night);
+  }
+  .dark\:text-white:where(.dark, .dark *) {
+    color: var(--color-white);
+  }
+  .dark\:focus\:outline-white:where(.dark, .dark *):focus {
+    outline-color: var(--color-white);
   }
 }
 @property --tw-border-style {

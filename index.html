@@ -10,29 +10,29 @@
 </head>
 
 <body>
-    <main id="dashboard" class="max-w-4xl w-full mx-auto p-6 bg-white text-black rounded-xl">
+    <main id="dashboard" class="max-w-4xl w-full mx-auto p-6 bg-white text-black rounded-xl dark:bg-night dark:text-white">
         <header id="header" class="flex flex-col sm:flex-row gap-4 justify-between">
             <h1 id="heading" class="text-2xl font-bold">Studio overview</h1><button id="theme-toggle"
-                class="px-3 py-2 border rounded-lg">Theme</button>
+                class="px-3 py-2 border rounded-lg  dark:border-white">Theme</button>
         </header>
         <div id="layout" class="grid grid-cols-1 lg:grid-cols-[160px_1fr] gap-6">
             <nav id="sidebar" class="hidden lg:block" aria-label="Dashboard sections"><a class="block px-2 py-2"
                     href="#stats">Overview</a><a class="block px-2 py-2" href="#activity">Activity</a></nav>
             <section>
                 <div id="stats" class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    <article id="visits" class="p-4 border border-black rounded-lg">
+                    <article id="visits" class="p-4 border border-black rounded-lg dark:border-white">
                         <h2>Visits</h2>
                         <p>240</p>
                     </article>
-                    <article id="bookings" class="p-4 border border-black rounded-lg">
+                    <article id="bookings" class="p-4 border border-black rounded-lg dark:border-white">
                         <h2>Bookings</h2>
                         <p>18</p>
                     </article>
-                    <article id="rating" class="p-4 border border-black rounded-lg">
+                    <article id="rating" class="p-4 border border-black rounded-lg dark:border-white">
                         <h2>Rating</h2>
                         <p>4.8</p>
                     </article>
-                    <button id="export" class="mr-4 mt-4 px-3 py-2 border rounded-lg hover:opacity-60 focus:outline-black focus:outline-solid focus:outline-2">Export summary</button><button
+                    <button id="export" class="mr-4 mt-4 px-3 py-2 border rounded-lg hover:opacity-60 focus:outline-black focus:outline-solid focus:outline-2 dark:focus:outline-white">Export summary</button><button
                         id="archive" disabled class="mt-4 px-3 py-2 border rounded-lg disabled:opacity-40">Archive unavailable</button>
             </section>
         </div>
